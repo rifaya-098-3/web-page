@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Web Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #d7ccc8, #f5f5dc);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: #fffaf0;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            width: 350px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeIn 1.2s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            color: #5d4037;
+        }
+
+        p {
+            color: #6d4c41;
+            font-size: 16px;
+        }
+
+        img {
+            margin: 15px 0;
+            border-radius: 10px;
+
+            /* FIXED IMAGE SIZE */
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            object-fit: cover;
+
+            transition: transform 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #8d6e63;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            background: #5d4037;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1> Welcome to My Website</h1>
+
+        <p>Welcome to a beautifully designed space where simplicity meets functionality.</p>
+
+        <img src="C:\Users\juman\Downloads\ww.avif" alt="Sample Image">
+
+        <p>
+            <a href="https://www.google.com" target="_blank">
+                Visit Google
+            </a>
+        </p>
+    </div>
+
+</body>
+</html>
