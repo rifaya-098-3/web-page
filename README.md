@@ -1,2 +1,2 @@
-# web-page
+# web-site
 my first web page
